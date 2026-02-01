@@ -1,0 +1,1 @@
+Vector databases store embeddings and allow similarity search using cosine similarity.
